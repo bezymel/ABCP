@@ -44,10 +44,7 @@ export default {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ chat_id: env.CHAT_ID, text, parse_mode: 'HTML', disable_web_page_preview: true })
     });
-    if (!r.ok) {
-      const err = await r.json().catch(() => ({}));
-      return reply(502, { ok: false, error: err.description || 'telegram error ' + r.status });
-    }
+    if (!r.ok) return reply(502, { ok: false });
     return reply(200, { ok: true });
   }
 };
