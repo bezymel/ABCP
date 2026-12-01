@@ -8,3 +8,17 @@
 .service:hover::after{width:100%}
 @media(max-width:1020px){.services__grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.services__grid{grid-template-columns:1fr}}
+
+.services__intro{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:1.08rem;line-height:1.5;color:var(--dark)}
+.services__intro li{position:relative;padding-left:26px}
+.services__intro li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--primary)}
+.services__intro b{font-weight:800}
+.service h3{font-size:1.2rem;line-height:1.25;font-weight:800;color:var(--dark)}
+.service p{color:var(--dark);font-size:1rem;font-weight:600;line-height:1.5}
+.service .service__details{font-size:.98rem;color:#3a4650;line-height:1.6;margin-top:4px}
+.service .service__features{gap:9px;margin-top:10px;padding-top:14px;border-top:1px solid var(--line);width:100%}
+.service .service__features li{font-size:.96rem;font-weight:600;color:var(--dark);line-height:1.45;padding-left:22px}
+.service .service__features li::before{content:"✓";font-size:.95rem;top:0}
+main .process-step{background:#fff;box-shadow:var(--shadow-sm);gap:12px}
+main .process-step h4{font-size:1.12rem;font-weight:800;color:var(--dark);line-height:1.25}
+main .process-step p{font-size:.96rem;font-weight:500;color:#3a4650;line-height:1.55}
