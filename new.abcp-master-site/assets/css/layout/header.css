@@ -1,5 +1,5 @@
 .header{position:fixed;top:14px;left:0;right:0;z-index:100;transition:top .35s var(--ease)}
-.header__inner{position:relative;width:calc(100% - 2*var(--gutter));margin-inline:auto;height:var(--header-h);padding:0 14px 0 24px;display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.84);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-radius:60px;border:1px solid rgba(39,41,43,.06);box-shadow:0 8px 30px rgba(39,41,43,.14),0 2px 6px rgba(39,41,43,.08);transition:height .35s var(--ease),box-shadow .35s,background .35s,border-radius .35s var(--ease)}
+.header__inner{position:relative;width:calc(100% - 2*var(--gutter));margin-inline:auto;height:var(--header-h);padding:0 14px 0 24px;display:flex;align-items:center;gap:18px;background:rgba(255,255,255,.97);border-radius:60px;border:1px solid rgba(39,41,43,.06);box-shadow:0 8px 30px rgba(39,41,43,.14),0 2px 6px rgba(39,41,43,.08);transition:height .35s var(--ease),box-shadow .35s,background .35s,border-radius .35s var(--ease)}
 .header.is-scrolled .header__inner{height:calc(var(--header-h) - 12px);background:rgba(255,255,255,.96);box-shadow:0 6px 24px rgba(39,41,43,.16),0 1px 4px rgba(39,41,43,.08)}
 /* Прилипание к верху при прокрутке */
 .header.is-scrolled{top:0}

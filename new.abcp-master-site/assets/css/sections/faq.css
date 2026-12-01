@@ -36,8 +36,7 @@
   border: 1px solid var(--faq-border);
   border-radius: var(--faq-radius);
   background: var(--faq-bg);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+
   transition: border-color var(--faq-speed), box-shadow var(--faq-speed);
 }
 

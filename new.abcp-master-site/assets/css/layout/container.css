@@ -2,3 +2,10 @@
 .section{padding:clamp(22px,3.2vw,44px) 0}
 .section__head{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:clamp(22px,3vw,36px);max-width:860px}
 .section__head p{color:var(--muted);font-size:1.05rem}
+.section__more{margin-top:clamp(18px,2.4vw,28px)}.section__more .btn svg{width:18px;height:18px;margin-left:8px;vertical-align:-3px}
+:where(main .section>.container){background:#fff;border-radius:var(--radius-xl);padding:clamp(20px,3vw,44px);box-shadow:var(--shadow-sm)}
+:where(main .section>.container) .card:not(.plan--featured){background:var(--bg);box-shadow:none}
+:where(main .section>.container) .card--lift:hover{box-shadow:var(--shadow-md)}
+:where(main .section>.container) .rating-box{background:var(--bg);box-shadow:none}
+:where(main .section>.container) .service__num{background:#fff}
+@media(max-width:560px){:where(main .section>.container){padding:18px 14px}}

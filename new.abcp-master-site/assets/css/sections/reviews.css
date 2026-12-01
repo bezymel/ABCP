@@ -13,5 +13,7 @@
 .review__meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:.84rem;color:var(--muted);margin-top:2px}
 .review__meta .stars{font-size:.85rem;letter-spacing:1px}
 .review p{color:#3b4248;font-size:.97rem;position:relative;z-index:1}
+.review__site{position:relative;z-index:1;font-size:.88rem;font-weight:700;color:var(--primary);word-break:break-all}
+.review__site:hover{text-decoration:underline}
 @media(max-width:1060px){.reviews__grid{columns:2}}
 @media(max-width:680px){.reviews__grid{columns:1}}

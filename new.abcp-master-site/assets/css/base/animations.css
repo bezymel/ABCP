@@ -9,8 +9,8 @@
 
 .scroll-progress{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--primary),var(--accent));z-index:300}
 /* Фоновые светящиеся сферы */
-.bg-orbs{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
-.bg-orbs i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.42;animation:blob 20s ease-in-out infinite alternate}
+.bg-orbs{display:none} /* убраны: тяжёлый blur + бесконечная анимация грузили слабые ПК */
+.bg-orbs i{position:absolute;border-radius:50%;opacity:.42}
 .bg-orbs i:nth-child(1){width:520px;height:520px;background:#bfe0f2;top:-120px;left:-120px;animation-duration:22s}
 .bg-orbs i:nth-child(2){width:580px;height:580px;background:#d8eefc;top:32%;right:-140px;animation-duration:26s;animation-delay:-6s}
 .bg-orbs i:nth-child(3){width:460px;height:460px;background:#c7e6f7;bottom:-100px;left:25%;animation-duration:20s;animation-delay:-10s}
@@ -31,4 +31,5 @@
 }
 @media (prefers-reduced-motion:reduce){
 .js [data-reveal]{opacity:1;transform:none;transition:none}
+*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
 }

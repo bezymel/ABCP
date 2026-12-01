@@ -1,6 +1,6 @@
 .footer{margin-top:clamp(22px,3.2vw,44px);padding-bottom:18px}
 .footer__box{position:relative;overflow:hidden;background:var(--dark);color:#c5ced5;border-radius:var(--radius-xl);padding:clamp(28px,4.5vw,64px)}
-.footer__box::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:var(--primary);filter:blur(120px);opacity:.35;right:-140px;top:-200px;animation:blob 20s ease-in-out infinite}
+.footer__box::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(7,104,154,.45),rgba(7,104,154,0) 70%);right:-140px;top:-200px;pointer-events:none}
 .footer__grid{
   position:relative;
   display:grid;

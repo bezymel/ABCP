@@ -25,3 +25,7 @@
 .form__status.is-err{color:#d64545}
 .hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
 @media(max-width:560px){.form__row{grid-template-columns:1fr}}
+.field input,.field textarea{background:#fff;border-color:var(--line)}
+.choice span{background:#fff;border:1px solid var(--line)}
+:where(main .section>.container) .form-card{background:#fff;box-shadow:var(--shadow-sm);border:1px solid var(--line)}
+.choice input:checked+span{background:var(--primary);border-color:var(--primary);color:#fff}

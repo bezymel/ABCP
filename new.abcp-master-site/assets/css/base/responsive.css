@@ -20,7 +20,7 @@ body{font-size:16.5px}
 }
 /* Планшет, портретная ориентация */
 @media(max-width:820px){
-:root{--radius-xl:28px;--radius-lg:22px;--radius-md:18px;--header-h:72px}
+:root{--header-h:72px}
 .card{padding:clamp(20px,4vw,30px)}
 .hero__content::after{width:260px;height:260px;border-width:34px}
 .hero__visual .slider{min-height:300px}
@@ -33,7 +33,7 @@ body{font-size:16.5px}
 }
 /* Телефон */
 @media(max-width:560px){
-:root{--gutter:12px;--radius-xl:24px;--radius-lg:20px;--radius-md:16px;--header-h:66px}
+:root{--gutter:12px;--header-h:66px}
 body{font-size:16px}
 h1{font-size:1.75rem}
 h2{font-size:1.5rem}
