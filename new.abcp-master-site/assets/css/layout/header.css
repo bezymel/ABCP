@@ -79,3 +79,11 @@
 .burger{margin-left:auto}
 .nav__extra .btn{display:inline-flex}
 }
+
+/* Меню: без плашек, с тонкой линией у активного пункта */
+.nav__link{background:none!important;box-shadow:none!important;border-radius:0;padding:10px 4px;margin:0 14px;font-weight:600;font-size:1rem;color:var(--dark);position:relative}
+.nav__link::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--primary);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav__link:hover{color:var(--primary)}
+.nav__link:hover::after,.nav__link.is-active::after{transform:scaleX(1)}
+.nav__link.is-active{color:var(--primary);font-weight:700}
+@media(max-width:1100px){.nav__link{margin:0;padding:14px 10px}}

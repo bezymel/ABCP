@@ -66,3 +66,18 @@
     height:18px;
   }
 }
+/* Полировка: тёмный hero, воздух, акцентные линии */
+.hero__content{background:var(--dark);color:#fff;box-shadow:var(--shadow-md)}
+.hero__content::after{border-color:rgba(25,163,216,.14)}
+.hero__content .eyebrow{background:rgba(255,255,255,.08);color:#cfe9f6}
+.hero__content .eyebrow::before{background:var(--accent)}
+.hero__content .grad{background:none;color:#6cc3ea;-webkit-text-fill-color:#6cc3ea}
+.hero__content .hero__accent{color:#c9d3da}
+.hero__content .btn--ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)}
+.hero__content .btn--ghost:hover{box-shadow:inset 0 0 0 1.5px #fff;color:#fff}
+.hero__content .stats{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;margin-top:14px;gap:8px}
+.hero__content .stats li{background:transparent;padding:0 8px 0 0}
+.hero__content .stats li:hover{background:transparent;transform:none}
+.hero__content .stats strong{color:#fff}
+.hero__content .stats span{color:#9fb0bb}
+.hero__visual{padding:10px}

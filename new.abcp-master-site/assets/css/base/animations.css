@@ -33,3 +33,4 @@
 .js [data-reveal]{opacity:1;transform:none;transition:none}
 *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
 }
+.scroll-progress{display:none!important}

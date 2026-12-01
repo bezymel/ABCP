@@ -9,3 +9,10 @@
 :where(main .section>.container) .rating-box{background:var(--bg);box-shadow:none}
 :where(main .section>.container) .service__num{background:#fff}
 @media(max-width:560px){:where(main .section>.container){padding:18px 14px}}
+
+/* Заголовки секций: короткая акцентная линия */
+main .section__head h2::before{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--primary);margin-bottom:16px}
+main .section{padding:clamp(14px,2vw,26px) 0}
+:where(main .section>.container){padding:clamp(24px,4vw,60px)}
+.service__num{border-radius:50%}
+.footer__box{box-shadow:var(--shadow-md)}

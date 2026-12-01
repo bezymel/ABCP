@@ -7,5 +7,5 @@
 --shadow-sm:0 4px 18px rgba(7,104,154,.07);--shadow-md:0 16px 44px rgba(39,41,43,.10);--shadow-lg:0 30px 70px rgba(7,104,154,.20);
 --ease:cubic-bezier(.22,1,.36,1);
 --container:100%;--gutter:clamp(14px,2.6vw,56px);--header-h:84px;
---font:'Inter','Manrope','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;
+--font:'Onest','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;--font-head:'Unbounded','Onest','Segoe UI',system-ui,sans-serif;
 }
