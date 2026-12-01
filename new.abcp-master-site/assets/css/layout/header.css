@@ -87,3 +87,38 @@
 .nav__link:hover::after,.nav__link.is-active::after{transform:scaleX(1)}
 .nav__link.is-active{color:var(--primary);font-weight:700}
 @media(max-width:1100px){.nav__link{margin:0;padding:14px 10px}}
+
+/* Шапка всегда непрозрачная */
+.header__inner,.header.is-scrolled .header__inner{background:#fff}
+
+/* Меню на ПК: капсула с «таблеткой» у активного пункта */
+@media(min-width:1061px){
+.nav{flex:0 1 auto;margin-inline:auto;background:var(--bg);padding:5px;border-radius:999px;gap:2px}
+.nav__link{margin:0;padding:11px 22px;border-radius:999px;font-size:.98rem;font-weight:700;transition:background .25s,color .25s,box-shadow .25s}
+.nav__link::after{display:none}
+.nav__link:hover{background:rgba(255,255,255,.7)!important;color:var(--primary)}
+.nav__link.is-active{background:#fff!important;color:var(--primary);box-shadow:0 2px 10px rgba(39,41,43,.12)!important}
+}
+
+/* Меню на телефоне: активная страница залита синим */
+@media(max-width:1060px){
+.nav__link{margin:0;padding:15px 20px;border-radius:14px;font-weight:700}
+.nav__link::after{display:none}
+.nav__link.is-active{background:var(--primary)!important;color:#fff!important;box-shadow:none!important}
+}
+
+/* ПК: без фона и линий, только синий текст при наведении и у активной страницы */
+@media(min-width:1061px){
+.nav{background:none;padding:0;border-radius:0;gap:6px}
+.nav__link,.nav__link:hover,.nav__link.is-active{background:none!important;box-shadow:none!important}
+.nav__link{padding:10px 16px;border-radius:0;font-weight:700;color:var(--dark)}
+.nav__link::after{display:none!important}
+.nav__link:hover,.nav__link.is-active{color:var(--primary)}
+}
+
+/* Итог: активный и наведённый пункт меню — только синий текст, на любой ширине */
+.nav__link:hover,
+.nav__link.is-active,
+.nav__link[aria-current="page"]{background:none!important;box-shadow:none!important;color:var(--primary)!important}
+.nav__link.is-active{font-weight:800}
+.nav,.nav__link,.nav__link:focus,.nav__link:active{-webkit-tap-highlight-color:transparent;outline:none!important;background:none!important;box-shadow:none!important}

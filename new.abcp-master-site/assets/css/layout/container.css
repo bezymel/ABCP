@@ -16,3 +16,10 @@ main .section{padding:clamp(14px,2vw,26px) 0}
 :where(main .section>.container){padding:clamp(24px,4vw,60px)}
 .service__num{border-radius:50%}
 .footer__box{box-shadow:var(--shadow-md)}
+main>nav.crumbs{opacity:1;font-size:.88rem}
+main>nav.crumbs ol{gap:0;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;width:fit-content;max-width:100%;margin:0 auto 0 0;box-shadow:var(--shadow-sm)}
+main>nav.crumbs .container{display:flex}
+main>nav.crumbs li{color:var(--dark);font-weight:700}
+main>nav.crumbs li+li:before{content:"\203A";margin:0 10px;opacity:.5;font-weight:400}
+main>nav.crumbs a{color:var(--primary);text-decoration:none;font-weight:500;transition:color .2s}
+main>nav.crumbs a:hover{color:var(--dark)}

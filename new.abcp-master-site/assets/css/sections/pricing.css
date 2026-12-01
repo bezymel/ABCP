@@ -25,3 +25,7 @@
 .price-row:hover .price-row__name{color:var(--primary)}
 @media(max-width:1020px){.plans{grid-template-columns:1fr}}
 @media(max-width:820px){.price-list{grid-template-columns:1fr}}
+
+@media(max-width:820px){
+.plan__badge{position:static;align-self:flex-start;margin-bottom:-4px}
+}

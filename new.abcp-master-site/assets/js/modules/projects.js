@@ -216,6 +216,7 @@
         tm = setTimeout(measure, 150);
       });
       measure(); w.addEventListener('load', measure);
+      if (d.fonts && d.fonts.ready) d.fonts.ready.then(measure);
     });
   });
 })(window, document);

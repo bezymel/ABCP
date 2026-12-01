@@ -29,3 +29,7 @@
 .choice span{background:#fff;border:1px solid var(--line)}
 :where(main .section>.container) .form-card{background:#fff;box-shadow:var(--shadow-sm);border:1px solid var(--line)}
 .choice input:checked+span{background:var(--primary);border-color:var(--primary);color:#fff}
+
+.field label{max-width:calc(100% - 44px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label{max-width:130%}
+@media(max-width:560px){.field input{padding:24px 16px 8px}.field label{left:18px;top:17px;font-size:.95rem}}
