@@ -121,4 +121,5 @@
 .nav__link.is-active,
 .nav__link[aria-current="page"]{background:none!important;box-shadow:none!important;color:var(--primary)!important}
 .nav__link.is-active{font-weight:800}
-.nav,.nav__link,.nav__link:focus,.nav__link:active{-webkit-tap-highlight-color:transparent;outline:none!important;background:none!important;box-shadow:none!important}
+.nav__link,.nav__link:focus,.nav__link:active{-webkit-tap-highlight-color:transparent;outline:none!important;background:none!important;box-shadow:none!important}
+.nav{-webkit-tap-highlight-color:transparent}

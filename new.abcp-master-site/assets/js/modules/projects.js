@@ -114,9 +114,9 @@
         loop = N > n;
         build();
         var gap = parseFloat(w.getComputedStyle(track).columnGap) || 0;
-        unit = N > 1
-          ? orig[1].getBoundingClientRect().left - orig[0].getBoundingClientRect().left
-          : orig[0].getBoundingClientRect().width + gap;
+        /* ширина по computed style: дробная и не зависит от transform (анимации появления) */
+        var tw = parseFloat(w.getComputedStyle(track).width) || track.clientWidth;
+        unit = (tw + gap) / n;
         setW = unit * N; step = unit * n;
         pages = loop ? Math.ceil(N / n) : 1;
         stop(); vel = 0;

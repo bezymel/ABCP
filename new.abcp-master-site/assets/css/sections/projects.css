@@ -63,4 +63,4 @@
   .project,.project__media>img{transition:none}
   .project:hover .project__media>img{transform:none}
 }
-@media(max-width:679px){.pslider__viewport{padding-inline:0}.pslider__item{width:100%}}
+@media(max-width:679px){.pslider__viewport{padding-inline:0}.pslider__item{width:100%;flex:0 0 100%}}
